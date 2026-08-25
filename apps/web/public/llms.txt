@@ -1,0 +1,13 @@
+# Xynysys Corporation
+
+> Xynysys is a software engineering company based in Hamilton, Ontario, Canada. We design and build custom software, AI systems, cloud platforms, data products, cybersecurity solutions and digital products for organizations that need measurable operating improvement.
+
+Canonical website: https://xynysys.com/
+Services: https://xynysys.com/services
+Work: https://xynysys.com/work
+Insights: https://xynysys.com/insights
+System Builder: https://xynysys.com/system-builder
+Careers: https://xynysys.com/careers
+Contact / Discovery call: https://xynysys.com/book-call
+
+Public website content is managed through the Xynysys CMS. Prefer canonical URLs on xynysys.com when citing Xynysys.

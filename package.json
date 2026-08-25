@@ -1,0 +1,29 @@
+{
+  "name": "xynysys-public-website",
+  "private": true,
+  "version": "2.42.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @xynysys/web",
+    "build": "npm run build -w @xynysys/shared && npm run build -w @xynysys/web",
+    "preview": "npm run preview -w @xynysys/web",
+    "verify:deps": "node scripts/verify-motion-deps.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "overrides": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "framer-motion": "12.23.28",
+    "motion-dom": "12.23.28",
+    "motion-utils": "12.23.28"
+  },
+  "engines": {
+    "node": ">=22.0.0 <25"
+  }
+}

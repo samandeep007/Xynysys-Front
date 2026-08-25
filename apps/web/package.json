@@ -1,0 +1,32 @@
+{
+  "name": "@xynysys/web",
+  "version": "1.42.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-seo.mjs && tsc -b && vite build && node scripts/prerender-seo.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.3.0",
+    "@studio-freight/lenis": "1.0.42",
+    "framer-motion": "12.23.28",
+    "gsap": "3.13.0",
+    "lucide-react": "0.541.0",
+    "motion-dom": "12.23.28",
+    "motion-utils": "12.23.28",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router-dom": "7.8.2",
+    "three": "0.179.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.7",
+    "@types/three": "0.179.0",
+    "@vitejs/plugin-react": "5.0.2",
+    "typescript": "5.9.2",
+    "vite": "7.1.3"
+  }
+}

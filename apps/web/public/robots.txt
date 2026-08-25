@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /manage-booking
+Disallow: /error/
+
+Sitemap: https://xynysys.com/sitemap.xml
